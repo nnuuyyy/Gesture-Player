@@ -1,68 +1,40 @@
-# 🎵 Air Chord Gesture Player (Detection Jari & Chord Musik)
+# 🎸 Ultimate Air Chord Suite (Gesture Chord Player)
 
-Aplikasi Python berbasis Computer Vision (**MediaPipe** + **OpenCV**) dan Synthesizer Audio (**Pygame** + **NumPy**) yang dapat mendeteksi gestur & jumlah jari dari webcam secara *real-time* untuk memainkan chord dan nada musik.
-
----
-
-## 📌 Fitur Utama
-
-- **Deteksi Dua Tangan Secara Real-time**:
-  - **Tangan Kiri**: Memilih **Nada Dasar / Root Note** (C, D, E, F, G, A, B).
-  - **Tangan Kanan**: Memilih **Kualitas Chord** (Major, Minor, 7th, Maj7, Min7, atau Mute).
-- **Audio Synthesizer Polyphonic Hifi**:
-  - Suara piano/organ sintetis yang hangat dengan envelope ADSR tanpa kliping/popping.
-- **Tampilan Interface (HUD Modern)**:
-  - Tampilan rangka tangan (*hand landmarks*) secara visual.
-  - Overlay status chord yang aktif, panduan gestur di layar, serta shortcut keyboard.
+Aplikasi Python berbasis Computer Vision (**MediaPipe Tasks API**) dan Audio Synthesizer (**Pygame** + **NumPy**) yang mengubah gestur tangan menjadi instrumen musik futuristik berbasis webcam secara *real-time*.
 
 ---
 
-## 🖐️ Panduan Gestur Jari
+## 🌟 6 Fitur Keren & Toggle ON/OFF
 
-### 1. Tangan Kiri (Root Note / Kunci Utama)
-| Gestur Jari Tangan Kiri | Nada Dasar (Root Note) |
-| :--- | :--- |
-| **1 Jari** (Telunjuk) | **C** |
-| **2 Jari** (Telunjuk + Tengah) | **D** |
-| **3 Jari** (Telunjuk + Tengah + Manis) | **E** |
-| **4 Jari** (Empat Jari) | **F** |
-| **5 Jari** (Semua Jari Terbuka) | **G** |
-| **0 Jari / Kepalan** | **A** |
-| **Pinch** (Cubit Jempol & Telunjuk) | **B** |
+| Shortcut Keyboard | Fitur | Deskripsi |
+| :---: | :--- | :--- |
+| **`w`** | **Whammy Bar / Pitch Bend** | Miringkan tangan di udara untuk membelokkan pitch/nada (*pitch bend modulation*). |
+| **`s`** / **`1`**-**`4`** | **Multi-Preset Pedalboard** | Ganti preset efek suara: <br> • **1**: Heavy Metal Distortion <br> • **2**: Clean Guitar <br> • **3**: Cyber Synth <br> • **4**: Jazz Organ |
+| **`b`** | **Backing Drum Beat** | Putar *beat drum rhythm* (Kick, Snare, Hi-Hat) di latar belakang. Atur tempo dengan **`+`** / **`-`**. |
+| **`r`** | **Chord Looper Engine** | Rekam urutan nada (*Record*) dan putar ulang (*Loop Playback*) sebagai *backing track*. |
+| **`p`** | **Laser & Particle FX** | Tampilan 6 senar laser virtual & efek percikan partikel neon bergetar saat nada aktif. |
+| **`o`** | **Dynamic Octave Shift** | Geser tangan ke atas layar untuk **Oktaf +1** (High Solo), atau ke bawah untuk **Oktaf -1** (Bass). |
 
-### 2. Tangan Kanan (Kualitas Chord / Variasi)
-| Gestur Jari Tangan Kanan | Kualitas Chord | Contoh (dengan Root C) |
-| :--- | :--- | :--- |
-| **0 Jari / Kepalan** | **MUTE / OFF** (Suara mati) | Suara Terhenti |
-| **1 Jari** | **Major** | **C** (C Mayor: C-E-G) |
-| **2 Jari** | **Minor** | **Cm** (C Minor: C-D#-G) |
-| **3 Jari** | **7th** (Dominant 7) | **C7** (C-E-G-A#) |
-| **4 Jari** | **Major 7th** | **Cmaj7** (C-E-G-B) |
-| **5 Jari** | **Minor 7th** | **Cm7** (C-D#-G-A#) |
+---
+
+## 🖐️ Panduan Kontrol Gestur
+
+- **Layar Kiri (Root Note / Kunci Utama)**:
+  - 1 Jari = **C** | 2 Jari = **D** | 3 Jari = **E** | 4 Jari = **F** | 5 Jari = **G** | Kepalan = **A** | Pinch = **B**
+- **Layar Kanan (Variasi Chord)**:
+  - Kepalan (0 Jari) = **MUTE / SUARA MATI**
+  - 1 Jari = **Major** | 2 Jari = **Minor** | 3 Jari = **7th** | 4 Jari = **Maj7** | 5 Jari = **Min7**
 
 ---
 
 ## 🚀 Cara Menjalankan
 
-1. Pastikan Anda berada di direktori proyek `E:\GestureChordPlayer`:
-   ```bash
-   cd E:\GestureChordPlayer
-   ```
+```powershell
+cd E:\GestureChordPlayer
+py main.py
+```
 
-2. Jalankan script utama:
-   ```bash
-   py main.py
-   ```
-
-3. Kontrol Keyboard:
-   - **`q`** : Keluar dari aplikasi.
-   - **`m`** : Toggle Mute (Matikan/Nyalakan Suara).
-
----
-
-## 🛠️ Dependensi
-- `opencv-python`
-- `mediapipe`
-- `pygame`
-- `numpy`
-- `sounddevice`
+### Kontrol Tambahan:
+- **`m`** : Toggle Mute / Unmute
+- **`f`** : Swap/balik kontrol tangan kiri dan kanan
+- **`q`** : Keluar dari aplikasi
